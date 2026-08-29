@@ -1,0 +1,15 @@
+﻿.lovable
+.lovable - Copy
+.output
+.output - Copy
+.tanstack
+.tanstack - Copy
+.vercel
+.vercel - Copy
+.wrangler
+.wrangler - Copy
+node_modules
+node_modules - Copy
+public
+src
+supabase

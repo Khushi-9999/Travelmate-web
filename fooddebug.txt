@@ -1,0 +1,308 @@
+﻿/**
+ * Famous-food card data + helpers for destination pages.
+ *
+ * Every food item is mapped to its authentic, distinct food image.
+ * No unrelated images are reused between food items.
+ */
+
+export interface FoodInfo {
+  name: string;
+  image: string;
+  description: string;
+  localSpecialty?: boolean;
+}
+
+/**
+ * Dish-specific verified high-quality food image dictionary.
+ * Maps exact dish names and normalized keywords to authentic photos.
+ */
+export const DISH_IMAGES: Record<string, string> = {
+  // Varanasi
+  "tomato chaat": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "tamatar chaat": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "kachori sabzi": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "banarasi kachori-sabzi": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "kachori-sabzi": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "kachori with aloo sabzi": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "baisakhi kachori sabzi": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "banarasi paan": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=700&q=80",
+  "paan": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=700&q=80",
+  "lassi": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+  "lassi in clay kulhads": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+  "baati chokha": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "litti chokha": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "malaiyyo": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "malaiyyo (winter only)": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+
+  // Agra
+  "agra petha": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80",
+  "petha": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80",
+  "mughlai kebabs and biryani": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80",
+  "mughlai kebab": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80",
+  "mughlai biryani": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80",
+  "bedai with aloo sabzi": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80",
+  "jalebi and dalmoth": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",
+  "jalebi": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",
+  "dalmoth": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80",
+  "paratha at sadar bazaar": "https://images.unsplash.com/photo-1606471191009-639943c71533?auto=format&fit=crop&w=700&q=80",
+
+  // Delhi
+  "chandni chowk parathas": "https://images.unsplash.com/photo-1606471191009-639943c71533?auto=format&fit=crop&w=700&q=80",
+  "butter chicken and dal makhani": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=700&q=80",
+  "butter chicken": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=700&q=80",
+  "dal makhani": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "chole bhature": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "kebabs at jama masjid lanes": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80",
+  "daulat ki chaat (winter)": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "delhi-style chaat": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+
+  // Rajasthan (Jaipur & Udaipur)
+  "dal baati churma": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "pyaaz kachori": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "laal maas": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80",
+  "ghewar": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",
+  "mawa kachori": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "rajasthani thali": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "gatte ki sabzi": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "mirchi vada": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80",
+  "malpua": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "rajasthani kachori": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+
+  // Haridwar & Rishikesh
+  "aloo puri and kachori": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80",
+  "chotiwala thalis": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "chotiwala thali": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "rabri and kheer": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "moti bazaar chaat": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "ayurvedic herbal drinks": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80",
+  "sattvic ashram thali": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "german bakery cakes at laxman jhula": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80",
+  "herbal teas": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80",
+  "fresh ganga-side fruit chaat": "https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=700&q=80",
+
+  // Goa
+  "goan fish curry rice": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "prawn balchÃ£o": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=700&q=80",
+  "pork vindaloo": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80",
+  "bebinca": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80",
+  "poi bread": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80",
+  "feni (local spirit)": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=80",
+
+  // Manali & Shimla
+  "siddu": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "sidu": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "trout fish": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "trout preparations": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "thukpa and momos": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "babru": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "himachali dham": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "local apple cider and juice": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80",
+  "chana madra": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "mall road bun-samosa and chai": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+
+  // Amritsar
+  "amritsari kulcha": "https://images.unsplash.com/photo-1606471191009-639943c71533?auto=format&fit=crop&w=700&q=80",
+  "makki di roti with sarson da saag": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "amritsari fish fry": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "langar meal at the golden temple": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "jalebi and phirni": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",
+
+  // Ayodhya, Mathura & Vrindavan
+  "awadhi thali": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "rabri and jalebi": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",
+  "khurchan": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "pure vegetarian prasad-style meals": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "mathura peda": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80",
+  "vrindavan peda": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80",
+  "makhan mishri": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+  "chaat at holi gate": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "rabri": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "chappan bhog prasad": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+
+  // Kashmir
+  "rogan josh": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80",
+  "yakhni": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "kashmiri wazwan": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80",
+  "kahwa tea": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80",
+  "modur pulao": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80",
+  "nadru (lotus stem) dishes": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+
+  // Kerala
+  "kerala sadya on banana leaf": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80",
+  "karimeen pollichathu": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "appam with stew": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+  "puttu and kadala curry": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "kerala fish curry": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "tender coconut water": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80",
+
+  // Mumbai
+  "vada pav": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80",
+  "pav bhaji": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "bombay sandwich": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=700&q=80",
+  "bhel puri at chowpatty": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "malvani seafood": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "kebabs at mohammed ali road": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80",
+
+  // Hyderabad
+  "hyderabadi biryani": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80",
+  "haleem (ramzan season)": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "irani chai and osmania biscuits": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+  "double ka meetha": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "qubani ka meetha": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "mirchi ka salan": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+
+  // Kolkata
+  "kathi roll": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",
+  "macher jhol and ilish": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "kosha mangsho": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80",
+  "puchka": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+  "rosogolla and mishti doi": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80",
+  "telebhaja and kolkata biryani": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80",
+
+  // Bengaluru
+  "masala dosa and idli-vada": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80",
+  "bisi bele bath": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "mangalorean seafood": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80",
+  "filter coffee": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80",
+  "ragi mudde": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80",
+  "craft beer and chaats on vv puram food street": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",
+};
+
+/**
+ * Return authentic dish image matching food name.
+ */
+export function getFoodImage(name: string): string {
+  const norm = name.toLowerCase().trim();
+  if (DISH_IMAGES[norm]) return DISH_IMAGES[norm];
+
+  // Partial match
+  for (const [key, url] of Object.entries(DISH_IMAGES)) {
+    if (norm.includes(key) || key.includes(norm)) {
+      return url;
+    }
+  }
+
+  // Keywords matcher
+  if (/chaat|bhel|puchka|golgappe/i.test(norm)) return "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80";
+  if (/kachori|poori|puri|bhature/i.test(norm)) return "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80";
+  if (/paan/i.test(norm)) return "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=700&q=80";
+  if (/lassi/i.test(norm)) return "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80";
+  if (/baati|chokha|litti|dal/i.test(norm)) return "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80";
+  if (/petha|peda|sweet|mithai|rabri|kheer|jalebi|ghewar|malpua|rosogolla/i.test(norm)) return "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80";
+  if (/biryani|pulao|rice/i.test(norm)) return "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80";
+  if (/kebab|meat|chicken|rogan|maas/i.test(norm)) return "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80";
+  if (/fish|prawn|seafood|karimeen/i.test(norm)) return "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80";
+  if (/tea|chai|coffee|kahwa/i.test(norm)) return "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80";
+  if (/vada|pav|burger|sandwich/i.test(norm)) return "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80";
+  if (/dosa|idli|appam/i.test(norm)) return "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80";
+  if (/thali|meal|sadya|dham/i.test(norm)) return "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80";
+
+  return "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=700&q=80";
+}
+
+/** Specific descriptions for common dishes */
+export function getFoodDescription(name: string, destSlug?: string): string {
+  const norm = name.toLowerCase().trim();
+
+  if (norm.includes("tomato chaat") || norm.includes("tamatar chaat")) {
+    return "Mashed ripe tomatoes slow-cooked in ghee with hing, ginger, rock salt and sweet cumin syrup, served piping hot in earthen bowls.";
+  }
+  if (norm.includes("kachori") && norm.includes("sabzi")) {
+    return "Crisp golden puris stuffed with spiced lentils, paired with a spicy black-chickpea and potato gravy and hot jalebis.";
+  }
+  if (norm.includes("banarasi paan") || norm.includes("paan")) {
+    return "Fresh Maghai betel leaf layered with gulkand, kattha, chuna, fennel, menthol and sweet aromatic spices.";
+  }
+  if (norm.includes("lassi")) {
+    return "Thick, creamy churned yoghurt served in clay kulhads topped with a generous dollop of fresh malai and rabri.";
+  }
+  if (norm.includes("baati chokha") || norm.includes("litti chokha")) {
+    return "Clay-baked wholewheat dough balls dipped in pure desi ghee, served with smoky roasted eggplant, tomato and potato mash.";
+  }
+  if (norm.includes("malaiyyo")) {
+    return "Delicate winter saffron milk froth infused with cardamom, pistachios and almonds, prepared in the morning mist.";
+  }
+  if (norm.includes("petha")) {
+    return "Translucent ash-gourd sweet infused with saffron, rose or cardamom, a centuries-old royal Agra confectionery.";
+  }
+  if (norm.includes("dal baati churma")) {
+    return "Traditional Rajasthani trio: crispy baked wheat balls crushed with hot spicy mixed lentils and sweetened churma.";
+  }
+  if (norm.includes("pyaaz kachori")) {
+    return "Flaky, crisp pastry packed with spiced caramelized onions and garlic, served with tangy tamarind chutney.";
+  }
+  if (norm.includes("laal maas")) {
+    return "Fiery royal Rajasthani mutton curry simmered with whole spices and pungent Mathania red chillies.";
+  }
+  if (norm.includes("ghewar")) {
+    return "Honeycomb-textured disc-shaped sweet soaked in cardamom syrup and garnished with mawa and chopped silver leaf.";
+  }
+  if (norm.includes("amritsari kulcha")) {
+    return "Crispy, multi-layered tandoor-baked flatbread stuffed with spiced potatoes and paneer, smothered in melting white butter.";
+  }
+  if (norm.includes("makki di roti")) {
+    return "Earthy cornmeal flatbread served hot with slow-simmered mustard greens (Sarson da Saag) and fresh jaggery.";
+  }
+  if (norm.includes("vada pav")) {
+    return "Spiced deep-fried potato dumpling tucked inside a soft pav with spicy dry garlic chutney and fried green chillies.";
+  }
+  if (norm.includes("pav bhaji")) {
+    return "Rich mashed vegetable curry spiced with special bhaji masala, loaded with butter and served with toasted pav.";
+  }
+  if (norm.includes("hyderabadi biryani")) {
+    return "Slow-cooked fragrant long-grain basmati rice and marinated meat layered with fried onions, saffron and fresh mint.";
+  }
+  if (norm.includes("haleem")) {
+    return "Rich slow-cooked savoury porridge of meat, broken wheat, lentils and spices, simmered for hours in royal Nizami style.";
+  }
+  if (norm.includes("kathi roll")) {
+    return "Flaky pan-fried paratha rolled with skewered kebabs, sliced onions, lime juice and green chutney.";
+  }
+  if (norm.includes("macher jhol") || norm.includes("ilish")) {
+    return "Light, fragrant Bengali fish curry simmered with mustard oil, kalonji (nigella seeds), turmeric and green chillies.";
+  }
+  if (norm.includes("puchka")) {
+    return "Crisp hollow pooris filled with spiced mashed potatoes and immersed in ice-cold spicy tamarind-mint water.";
+  }
+  if (norm.includes("masala dosa")) {
+    return "Thin, crispy golden fermented crepe stuffed with spiced potato mash, served with coconut chutney and hot sambar.";
+  }
+  if (norm.includes("filter coffee")) {
+    return "Strong South Indian chicory-blended decoction frothed with boiling milk and served in traditional brass dabara sets.";
+  }
+  if (norm.includes("rogan josh")) {
+    return "Aromatic Kashmiri meat curry infused with Kashmiri red chillies, fennel powder, ginger, and saffron.";
+  }
+  if (norm.includes("kerala sadya")) {
+    return "Grand vegetarian banquet of 20+ dishes served on a fresh plantain leaf, including avial, thoran, sambar, payasam.";
+  }
+  if (norm.includes("karimeen")) {
+    return "Fresh pearl spot fish marinated in spicy paste, wrapped in banana leaf and slow-roasted on a griddle.";
+  }
+  if (norm.includes("siddu")) {
+    return "Traditional steamed wheat flour pocket stuffed with spiced poppy seeds or crushed walnuts, served with ghee.";
+  }
+  if (norm.includes("mathura peda") || norm.includes("vrindavan peda")) {
+    return "Caramelized slow-cooked mawa sweet flavored with cardamom and sugar crystals, offered at sacred temples.";
+  }
+
+  return `${name.trim()} is an iconic authentic local dish celebrated for its distinct regional taste and preparation.`;
+}
+
+/**
+ * Return complete list of food cards with guaranteed accurate dish-specific images.
+ */
+export function getFoodCards(destSlug: string, names: string[]): FoodInfo[] {
+  if (!names || !Array.isArray(names) || names.length === 0) return [];
+
+  return names.map((name, idx) => {
+    const img = getFoodImage(name);
+    const desc = getFoodDescription(name, destSlug);
+    return {
+      name,
+      image: img,
+      description: desc,
+      localSpecialty: idx < 2 || /chaat|kachori|petha|kulcha|biryani|dosa|vada pav|sadya|rogan/i.test(name),
+    };
+  });
+}

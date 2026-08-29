@@ -1,0 +1,32 @@
+﻿
+Name                   Length
+----                   ------
+01_chaat.jpg            18223
+02_kachori.jpg          21981
+03_paan.jpg             55771
+04_lassi_dosa_chai.jpg  20365
+05_dal_curry.jpg        35229
+06_sweets_rabri.jpg     14807
+07_petha_peda.jpg       24857
+08_biryani.jpg          54943
+09_bedai_puri.jpg       31731
+10_jalebi_sweets.jpg    18453
+11_dalmoth.jpg          34271
+13_butter_chicken.jpg   45678
+14_kebab.jpg            87002
+15_thali.jpg            48900
+16_meat_curry.jpg       31270
+17_fish.jpg             32643
+18_prawn.jpg            32873
+19_cake.jpg             30289
+20_bread.jpg            42320
+21_drink.jpg            15896
+22_juice.jpg            34354
+23_tea.jpg              17434
+24_fruitchaat.jpg       31165
+25_vadapav.jpg          31701
+26_sandwich.jpg         27365
+27_coffee.jpg           45017
+_listing.txt              908
+
+

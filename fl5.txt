@@ -1,0 +1,7 @@
+﻿C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\config.toml
+C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\migrations\20260809125915_e7f56b7a-3e3d-463b-a185-92b976f20702.sql
+C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\migrations\20260809125937_6b3627f4-b266-4cff-a102-8f672e575d55.sql
+C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\migrations\20260809131756_00b1ef2a-c72b-489f-ad2d-29483bae5a38.sql
+C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\migrations\20260811161826_71dba3f3-d1fe-4b27-b7ba-53dbdcdbdabc.sql
+C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\migrations\20260812155813_4d0a502b-382e-4f5c-a51f-337d4991cced.sql
+C:\Users\hp\Desktop\Travelmate\route-radiancy\supabase\migrations\20260812160215_6589e547-2f55-4708-9237-abdd5fef6398.sql
