@@ -1,0 +1,122 @@
+[
+ {
+  "slug": "varanasi-ghats-first-timer",
+  "status": 200,
+  "h1": "A First-Timer&#x27;s Morning on the Ghats of Varanasi",
+  "author": "Rohit Verma",
+  "readTime": 7,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Ahilya_Ghat_by_the_Ganges%2C_Var",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "rajasthan-golden-triangle-week",
+  "status": 200,
+  "h1": "Delhi, Agra, Jaipur: A Realistic One-Week Golden Triangle",
+  "author": "Meera Iyer",
+  "readTime": 8,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_fr",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "taj-mahal-sunrise-guide",
+  "status": 200,
+  "h1": "Seeing the Taj Mahal at Sunrise: A Practical Guide",
+  "author": "Ananya Sharma",
+  "readTime": 6,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Mahal_%28Edited%29.jpeg",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "kerala-backwaters-houseboat",
+  "status": 200,
+  "h1": "Kerala Backwaters: Choosing the Right Houseboat",
+  "author": "Nisha Menon",
+  "readTime": 7,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/ee/House_Boat_DSW.jpg",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "goa-beaches-heritage-guide",
+  "status": 200,
+  "h1": "Goa Beyond the Tourist Shacks: North vs South Goa",
+  "author": "Francis D&#x27;Souza",
+  "readTime": 7,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Goa_Beach.jpg/1280px-Goa_Beach.j",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "amritsar-golden-temple-langar",
+  "status": 200,
+  "h1": "Amritsar in 48 Hours: Golden Temple, Langar and Wagah",
+  "author": "Simran Kaur",
+  "readTime": 6,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "himachal-manali-shimla-road-trip",
+  "status": 200,
+  "h1": "Shimla to Manali by Road: What to Expect",
+  "author": "Aditya Thakur",
+  "readTime": 7,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/03/Manali_City.jpg",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "india-budget-travel-tips",
+  "status": 200,
+  "h1": "Travelling India on a Real Budget: Trains, Stays and Food",
+  "author": "Priya Nair",
+  "readTime": 8,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/75/India_Gate_%28All_India_War_Memorial%2",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "udaipur-lake-palace-guide",
+  "status": 200,
+  "h1": "Udaipur: City of Lakes, Heritage Havelis &amp; Royal Ghats",
+  "author": "Karan Singh Mewar",
+  "readTime": 7,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Lake_Pichola%2C_Udaipur.jpg/1280",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ },
+ {
+  "slug": "rishikesh-rafting-yoga",
+  "status": 200,
+  "h1": "Rishikesh: Rafting in the Morning, Yoga by Evening",
+  "author": "Kabir Rawat",
+  "readTime": 6,
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Rishikesh-Lakshman_Jhula_by_Kaus",
+  "structuredGuide": true,
+  "sectionCount": 5,
+  "backLink": true,
+  "PASS": "YES"
+ }
+]

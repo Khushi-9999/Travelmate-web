@@ -1,0 +1,7 @@
+status: 200
+has author Souza (any encoding): true
+has Goa hero image: true
+has Overview: true
+has Basilica of Bom Jesus (Goa-specific): true
+has Fontainhas (Goa-specific): true
+has 7 min read: true

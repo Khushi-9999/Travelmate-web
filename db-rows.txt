@@ -1,0 +1,9 @@
+HTTP 200 — 8 rows
+taj-mahal-sunrise-guide | author=Ananya Sharma | read=6 | cat=Guides | img=https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited)
+varanasi-ghats-first-timer | author=Rohit Verma | read=7 | cat=City Guides | img=https://commons.wikimedia.org/wiki/Special:FilePath/Ahilya_Ghat_by_the
+rajasthan-golden-triangle-week | author=Meera Iyer | read=8 | cat=Itineraries | img=https://commons.wikimedia.org/wiki/Special:FilePath/East_facade_Hawa_M
+rishikesh-rafting-yoga | author=Kabir Rawat | read=6 | cat=Adventure | img=https://commons.wikimedia.org/wiki/Special:FilePath/Rishikesh-Lakshman
+kerala-backwaters-houseboat | author=Nisha Menon | read=7 | cat=Guides | img=https://commons.wikimedia.org/wiki/Special:FilePath/House_Boat_DSW.jpg
+amritsar-golden-temple-langar | author=Simran Kaur | read=6 | cat=City Guides | img=https://commons.wikimedia.org/wiki/Special:FilePath/The_Golden_Temple_
+himachal-manali-shimla-road-trip | author=Aditya Thakur | read=7 | cat=Road Trips | img=https://commons.wikimedia.org/wiki/Special:FilePath/Manali_City.jpg?wi
+india-budget-travel-tips | author=Priya Nair | read=8 | cat=Tips | img=https://commons.wikimedia.org/wiki/Special:FilePath/India_Gate_(All_In
